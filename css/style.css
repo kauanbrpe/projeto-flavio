@@ -65,18 +65,37 @@ h1{
     padding: 20px;
 }
 
-.top3 img{
+.card{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    gap: 50px;
+}
+
+.card img{
     width: 300px;
     height: auto;
     border-radius: 10px;
     transition: transform 0.3s;
     border: 5px solid gold;
+    position: relative;
+    z-index: 2;
 }
 
-.top3 h1{
+.card h1{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translate(-40%, -50%);
     font-size: 100px;
     color: white;
+    opacity: 0.3;
+    margin: 0;
+    z-index: 1;
+    pointer-events: none;
 }
+
 
 .poster-container {
     position: relative;
