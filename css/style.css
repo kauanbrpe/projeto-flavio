@@ -60,6 +60,7 @@ h1{
 
 .top3{
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     padding: 20px;
 }
@@ -77,15 +78,56 @@ h1{
     color: white;
 }
 
-.filmes-em-destaque{
-    text-align: center;
-    padding: 20px;
+.poster-container {
+    position: relative;
     width: 100%;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
 }
 
-.filmes-em-destaque img{
+.poster-container img {
     width: 100%;
-    height: auto;
-    border-radius: 10px;
-    transition: transform 0.3s;
+    height: 100%;
+    display: block;
+    opacity: 50%;
+    border-radius: 25px;
 }
+
+.poster-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    text-align: right;
+}
+
+.poster-text h2{
+    font-size: 2em;
+    margin: 0;
+}
+
+.poster-text p{
+    font-size: 1em;
+    margin: 0;
+}
+
+.poster-text button {
+    height: 50px;
+    width: 150px;
+    font-size: 1em;
+    background-color: red;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    align-self: flex-end;
+}
+
