@@ -67,10 +67,10 @@ h1{
 
 .card{
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 10px;
     position: relative;
-    gap: 50px;
+    padding: 15px;
 }
 
 .card img{
@@ -94,6 +94,23 @@ h1{
     margin: 0;
     z-index: 1;
     pointer-events: none;
+}
+
+.info {
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+}
+
+.info h2 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.info p {
+    font-size: 14px;
+    opacity: 0.8;
+    line-height: 1.4;
 }
 
 
