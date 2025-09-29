@@ -187,14 +187,14 @@ h1{
     }
 
     .filmes {
-        justify-content: center;
         gap: 18px;
         padding: 15px;
     }
 
     .filmes img {
-        width: 170px;
-        height: 255px;
+        justify-content: center;
+        width: 140px;
+        height: 225px;
     }
 
     .top3 {
@@ -204,7 +204,7 @@ h1{
     }
 
     .card img {
-        width: 260px;
+        width: 190px;
     }
 
     .card h1 {
