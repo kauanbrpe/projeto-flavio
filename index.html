@@ -4,18 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Streamly</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/base.css"> 
+    <link rel="stylesheet" href="./css/home.css">
+    <link rel="stylesheet" href="./css/listas.css">
     <link rel="shortcut icon" href="./icon/Copilot_20250918_105947.png">
 </head>
 <body>
     <div class="header">
-        <a href="index.html"><img id="logo-streamly" src="./icon/Copilot_20250918_105946.png" alt=""></a>
-        <p>Bem-vindo ao Streamly, sua plataforma de streaming favorita!</p>
+        <div class="header-left">
+            <a href="index.html"><img id="logo-streamly" src="./icon/Copilot_20250918_105946.png" alt=""></a>
+        </div>
+    
         <div class="menu">
             <a href="index.html">🏠 Home</a>
-            <a href="./telas/filmes.html">🎥 Filmes</a>
-            <a href="./telas/series.html">🎬 Series</a>
-            <a href="">🔍 Pesquisar...</a>
+            <a href="./telas/all-films.html">🎥 Filmes</a>
+            <a href="./telas/all-series.html">🎬 Series</a>
+        </div>
+    
+        <div class="header-right">
+            <input type="text" placeholder="Procurar..." class="barra-pesquisa">
         </div>
     </div>
 
@@ -30,18 +37,10 @@
         </div> 
     </div>
 
-    <h1>Top 5 Hoje</h1>
+    <h1>Top 3</h1>
     <div class="top3">
         <div class="card">
             <h1>1</h1>
-            <img src="./img/top3/sddefault.jpg" alt="">
-            <div class="info">
-                <h2>Casa Gucci</h2>
-                <p>📅 2021 | ⌚ 2h37min</p>
-            </div>
-        </div>
-        <div class="card">
-            <h1>2</h1>
             <img src="./img/top3/hqdefault.jpg" alt="">
             <div class="info">
                 <h2>Paixão de Cristo</h2>
@@ -49,7 +48,7 @@
             </div>
         </div>
         <div class="card">
-            <h1>3</h1>
+            <h1>2</h1>
             <img src="./img/top3/o-corvo-capa.jpg" alt="">
             <div class="info">
                 <h2>O Corvo</h2>
@@ -57,46 +56,33 @@
             </div>
         </div>
         <div class="card">
-            <h1>4</h1>
+            <h1>3</h1>
             <img src="./img/top3/hq720.jpg" alt="">
             <div class="info">
                 <h2>Dormir de olhos Abertos</h2>
                 <p>📅 2024 | ⌚ 1h37min</p>
             </div>
         </div>
-        <div class="card">
-            <h1>5</h1>
-            <img src="./img/top3/83a5ae8e4638fd70a14c64f684f8eff63ea7a00d8e80b822d96ee0e3f0abcb75.jpg" alt="">
-            <div class="info">
-                <h2>O Culto de Chucky</h2>
-                <p>📅 2017 | ⌚ 1h31min</p>
-            </div>
-        </div>
-        
     </div>
     
-    <a href="./telas/filmes.html"><h1>Filmes</h1></a>
+    <a href="./telas/all-films.html"><h1>Filmes</h1></a>
     <div class="filmes">
-        <a href=""><img src="./img/filmes/dormir_de_olhos_abertos.png" alt=""></a>
-        <a href=""><img src="../img/filmes/11703032-poster.avif" alt=""></a>
-        <a href=""><img src="../img/filmes/2023-3689-o-culto-de-chucky-poster.webp" alt=""></a>
-        <a href=""><img src="../img/filmes/81Jt+bUY+0L.AC_SX500.jpg" alt=""></a>
-        <a href=""><img src="../img/filmes/a45ef1856c1533932156e4cfeeefa0d7.webp" alt=""></a>
-        <a href=""><img src="../img/filmes/casa-gucci.jpg" alt=""></a>
-        <a href=""><img src="../img/filmes/cdc04c6e-43d4-4d9a-a6c6-d44d2f1c3a71_m.jpg" alt=""></a>
-        <a href=""><img src="../img/filmes/Paixao-de-cristo-poster.jpg" alt=""></a>
+        <a href="./telas/model-film.html"><img src="./img/filmes/dormir_de_olhos_abertos.png" alt=""></a>
+        <a href="./telas/model-film.html"><img src="../img/filmes/11703032-poster.avif" alt=""></a>
+        <a href="./telas/model-film.html"><img src="../img/filmes/2023-3689-o-culto-de-chucky-poster.webp" alt=""></a>
+        <a href="./telas/model-film.html"><img src="../img/filmes/81Jt+bUY+0L.AC_SX500.jpg" alt=""></a>
+        <a href="./telas/model-film.html"><img src="../img/filmes/a45ef1856c1533932156e4cfeeefa0d7.webp" alt=""></a>
+        <a href="./telas/model-film.html"><img src="../img/filmes/Paixao-de-cristo-poster.jpg" alt=""></a>
     </div>
 
-    <a href="./telas/series.html"><h1>Séries</h1></a>
+    <a href="./telas/all-series.html"><h1>Séries</h1></a>
     <div class="filmes">
-        <a href=""><img src="../img/series/17006d3b77185df750ab5fd081eba1b5.jpg" alt=""></a>
-        <a href=""><img src="../img/series/25125c83576ee3af5036d8aad90970fc.jpg" alt=""></a>
-        <a href=""><img src="../img/series/2f73ecdf2584dbda63c241f671e61e3e.jpg" alt=""></a>
-        <a href=""><img src="../img/series/MV5BZmY3ZmM2YWQtMmRmMS00YTRmLTk4OTctNzdiYzEzYzA0OTg4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt=""></a>
-        <a href=""><img src="../img/series/81by29h+BaL._UF1000,1000_QL80_.jpg" alt=""></a>
-        <a href=""><img src="../img/series/81b8PmCwhlL._UF1000,1000_QL80_.jpg" alt=""></a>
-        <a href=""><img src="../img/series/8-series-mais-populares-da-netflix-stranger-things-20230117125738.webp" alt=""></a>
-        <a href=""><img src="../img/series/images (1).jpg" alt=""></a>
+        <a href="./telas/model-serie.html"><img src="../img/series/25125c83576ee3af5036d8aad90970fc.jpg" alt=""></a>
+        <a href="./telas/model-serie.html"><img src="../img/series/2f73ecdf2584dbda63c241f671e61e3e.jpg" alt=""></a>
+        <a href="./telas/model-serie.html"><img src="../img/series/MV5BZmY3ZmM2YWQtMmRmMS00YTRmLTk4OTctNzdiYzEzYzA0OTg4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt=""></a>
+        <a href="./telas/model-serie.html"><img src="../img/series/81by29h+BaL._UF1000,1000_QL80_.jpg" alt=""></a>
+        <a href="./telas/model-serie.html"><img src="../img/series/81b8PmCwhlL._UF1000,1000_QL80_.jpg" alt=""></a>
+        <a href="./telas/model-serie.html"><img src="../img/series/images (1).jpg" alt=""></a>
     </div>
 
     <div class="rodape">
@@ -104,6 +90,7 @@
             <p>Desenvolvido por Kauan Henrique e Dayanne Souza</p>
             <p>Centro Unversitário Tiradentes - UNIT</p>
             <p>Todos os direitos reservados para Streamly</p>
+            <p>Sites Parceiros: Letterboxd • Social film discovery.</p>
     </div>
 </body>
 </html>

@@ -1,71 +1,11 @@
-body{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: black;
-    color: white;
-}
-
-.header{
-    display: flex;
-    align-items: center;
-    justify-self: center;
-    text-align: center;
-    gap: 10px;
-    padding: 10px;
-    width: 99.8%;
-    background: #1c1c1c;
-}
-
-#logo-streamly{
-    width: 100px;
-}
-
-a{
-    text-decoration: none;
-    color: white;
-}
-
-h1{
-    font-size: 30px;
-    color: red;
-}
-
-.filmes{
+.top3 {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
     padding: 20px;
 }
 
-.filmes img {
-    width: 200px;
-    height: 300px;
-    border-radius: 10px;
-    transition: transform 0.3s;
-}
-
-.rodape{
-    background: #1c1c1c;
-    text-align: center;
-    padding: 10px;
-    margin-top: 20px;
-}
-
-.menu{
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    padding: 10px;
-    background: #1c1c1c;
-}
-
-.top3{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 20px;
-}
-
-.card{
+.card {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -73,17 +13,17 @@ h1{
     padding: 15px;
 }
 
-.card img{
+.card img {
     width: 300px;
     height: auto;
     border-radius: 10px;
     transition: transform 0.3s;
-    border: 5px solid gold;
+    border: 5px solid rgb(94, 78, 160);
     position: relative;
     z-index: 2;
 }
 
-.card h1{
+.card h1 {
     position: absolute;
     top: 50%;
     left: 0;
@@ -113,7 +53,6 @@ h1{
     line-height: 1.4;
 }
 
-
 .poster-container {
     position: relative;
     width: 100%;
@@ -137,21 +76,37 @@ h1{
     right: 0;
     bottom: 0;
     color: white;
-    padding: 20px;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    gap: 10px;
+    justify-content: flex-end; 
+    align-items: flex-end; 
+    padding: 30px;
+    gap: 20px;
+}
+
+.poster-text h2, 
+.poster-text p {
     text-align: right;
 }
 
-.poster-text h2{
+.poster-text button {
+    height: 50px;
+    width: 150px;
+    font-size: 1em;
+    background-color: red;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.poster-text h2 {
     font-size: 2em;
     margin: 0;
 }
 
-.poster-text p{
+.poster-text p {
     font-size: 1em;
     margin: 0;
 }
@@ -168,35 +123,6 @@ h1{
 }
 
 @media (min-width: 1280px) and (max-width: 1366px) {
-    .header {
-        padding: 12px;
-        gap: 12px;
-    }
-
-    #logo-streamly {
-        width: 90px;
-    }
-
-    h1 {
-        font-size: 26px;
-    }
-
-    .menu {
-        gap: 15px;
-        padding: 8px;
-    }
-
-    .filmes {
-        gap: 18px;
-        padding: 15px;
-    }
-
-    .filmes img {
-        justify-content: center;
-        width: 140px;
-        height: 225px;
-    }
-
     .top3 {
         justify-content: center;
         gap: 18px;

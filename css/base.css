@@ -1,0 +1,84 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: black;
+    color: white;
+}
+
+.header {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 10px 30px;
+    width: auto;
+    background: #1c1c1c;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+#logo-streamly {
+    width: 100px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+h1 {
+    font-size: 36px;
+    color: white;
+    font-weight: bold;
+    padding: 10px 30px; 
+    border-left: 5px solid red;
+}
+
+.rodape {
+    background: #1c1c1c;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 10px;
+    background: #1c1c1c;
+}
+
+.barra-pesquisa {
+    padding: 5px;
+    border-radius: 4px;
+    border: none;
+    background-color: #333;
+    color: white;
+}
+
+@media (min-width: 1280px) and (max-width: 1366px) {
+    .header {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    #logo-streamly {
+        width: 90px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .menu {
+        gap: 15px;
+        padding: 8px;
+    }
+}
